@@ -14,6 +14,10 @@
           Kontakt
         </h1>
 
+        <p class="contact__intro p-b-15">
+          Za dodatne informacije ili dogovor termina slobodno mi se obratite telefonom, putem e-maila ili kontaktnog obrasca.
+        </p>
+
         <div class="contact__info-data is-flex is-flex-direction-column" style="gap: 15px;">
           <div class="data is-flex is-align-items-center" style="gap: 10px">
             <svg-icons icon="location" stroke="#22625D"/>
@@ -36,7 +40,7 @@
         </div>
 
         <button class="button is-fullwidth" @click="modals.contact = true">
-          Kontaktirajte nas
+          Pošaljite upit
         </button>
 
         <div class="social-media">

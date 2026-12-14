@@ -13,45 +13,31 @@
           </div>
           <div class="column is-12-touch is-8-desktop column--text">
             <p class="p-b-15">
-              Ja sam Danijela Tadić, licencirani gestalt psihoterapeut, Imago terapeut u superviziji i magistra pedagogije. Oduvijek me
-              privlačila ideja kako pomoći drugima i bolje se međusobno razumjeti. Na taj put krećem
-              upisujući studij pedagogije. Profesionalnu karijeru započinjem radeći u osnovnoj školi te u
-              sustavu obrazovanja ostajem duži period. Dodatno sam se educirala u području
-              profesionalnog usmjeravanja i savjetovanja u razvoju karijere te sam završila program
-              stručnog usavršavanja vezan uz upravljanje ljudskim resursima.
+              Ja sam Danijela Tadić, licencirana gestalt psihoterapeutkinja, Imago terapeutkinja u superviziji i magistra pedagogije.
             </p>
             <p class="p-b-15">
-              Sa gestaltom se susrećem kada sam imala 25 godina. Kroz vlastito terapijsko iskustvo, moja
-              terapeutica me primila za ruku i povela na jedno nevjerojatno putovanje. Pružajući mi
-              podršku, često me poticala da “bacim” drugačiji pogled na stvari. Gestalt i ja družili smo se
-              tijekom svih ovih godina na različite načine.
-            </p>
-<!--            <p class="p-b-15">-->
-<!--              Kao vanjski suradnik u pružanju savjetodavnih usluga surađujem s Centrom za poremećaje hranjenja BEA. Kontinuirano se dodatno educiram i usavršavavam te sam uključena u superviziju psihoterapijskog rada s ciljem što kvalitetnijeg rada s klijentima.-->
-<!--              <span class="is-block">-->
-<!--            Pridruženi sam član Društva gestalt i integrativnih psihoterapeuta Hrvatske (DGIPH).-->
-<!--          </span>-->
-<!--            </p>-->
-            <p class="p-b-15">
-              Tijekom trogodišnjeg osobnog iskustva partnerske terapije prema principima
-              <span class="has-text-italic">Imago terapije partnerskih odnosa</span>  javlja mi se želja za potpunijim upoznavanjem sebe te upisujem
-              edukaciju za gestalt psihoterapeuta pri <span class="has-text-italic">Centru IGW Zagreb.</span> Prije tri godine odlučila sam se u
-              potpunosti posvetiti psihoterapijskom radu s klijentima te sam otvorila privatnu praksu.
+              Oduvijek me privlačila ideja kako pomoći drugima i bolje se međusobno razumjeti. Na taj put krenula sam upisujući studij pedagogije. Profesionalnu karijeru započela sam radeći u osnovnoj školi, a potom sam duži period ostala u sustavu obrazovanja. Dodatno sam se educirala u području profesionalnog usmjeravanja i savjetovanja u razvoju karijere te završila program stručnog usavršavanja vezan uz upravljanje ljudskim resursima.
             </p>
             <p class="p-b-15">
-              Posebno me zanimaju partnerski odnosi te trenutno završavam edukaciju iz partnerske
-              terapije prema principima Imago terapije.
+              S gestaltom sam se susrela kada sam imala 25 godina. Kroz vlastito terapijsko iskustvo moja terapeutkinja primila me za ruku i povela na jedno nevjerojatno putovanje. Pružajući mi podršku, često me poticala da „bacim” drugačiji pogled na stvari. Gestalt i ja družili smo se tijekom svih ovih godina na različite načine.
             </p>
             <p class="p-b-15">
-              Kao vanjski suradnik u pružanju psihoterapijskih i savjetodavnih usluga surađujem s
-              Centrom za poremećaje hranjenja BEA. Kontinuirano se dodatno educiram i usavršavam te
-              sam uključena u superviziju psihoterapijskog rada s ciljem što kvalitetnijeg rada s klijentima.
-              Članica sam Hrvatske komore psihoterapeuta (HKPT) i integrativnih psihoterapeuta Hrvatske (DGIPH).
+              Tijekom trogodišnjeg osobnog iskustva partnerske terapije prema principima Imago terapije partnerskih odnosa javila mi se želja za potpunijim upoznavanjem sebe, što me potaknulo na upis edukacije za gestalt psihoterapeuta pri Centru IGW Zagreb.
             </p>
-            <p class="">
-              Radeći ovaj posao ostvarila sam svoj davni san o tome što želim biti i što želim raditi.
-              Privatno sam supruga i majka jednog dječaka i jedne djevojčice. Životni prostor dijelimo s
-              jednom macom.
+            <p class="p-b-15">
+              S vremenom sam odlučila svoj profesionalni put u potpunosti usmjeriti prema psihoterapiji te sam otvorila vlastitu privatnu praksu.
+            </p>
+            <p class="p-b-15">
+              Posebno me zanimaju partnerski odnosi, zbog čega sam nastavila svoje stručno usavršavanje kroz edukaciju iz partnerske terapije prema principima Imago terapije, koju trenutačno završavam uz superviziju.
+            </p>
+            <p class="p-b-15">
+              Kontinuirano se dodatno educiram i usavršavam te sam uključena u superviziju psihoterapijskog rada s ciljem što kvalitetnijeg rada s klijentima.
+            </p>
+            <p class="p-b-15">
+              Članica sam Hrvatske komore psihoterapeuta (HKPT) i Društva gestalt i integrativnih psihoterapeuta Hrvatske (DGIPH).
+            </p>
+            <p class="p-b-15">
+              Radeći ovaj posao ostvarila sam svoj davni san o tome što želim biti i što želim raditi. Privatno sam supruga i majka jednog dječaka i jedne djevojčice. Životni prostor dijelimo s jednom macom.
             </p>
           </div>
           <div class="column is-4 column--image--desktop is-hidden-touch">

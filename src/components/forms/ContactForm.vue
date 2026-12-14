@@ -21,6 +21,8 @@
           <b-input
               v-model="formData.email"
               type="email"
+              form="contact-form"
+              validation-message="Molim vas unesite valjanu e-mail adresu."
               required
           ></b-input>
         </b-field>
@@ -51,16 +53,17 @@
               v-model="formData.message"
               maxlength="3000"
               type="textarea"
-              reqired
+              required
           ></b-input>
         </b-field>
       </div>
     </div>
 
     <div class="column is-12">
-      <form class="form" :name="`contact`" netlify netlify-honeypot="bot-field" method="post">
+      <form id="contact-form" class="form" :name="`contact`" netlify netlify-honeypot="bot-field" method="post" @submit="trackSubmissionAttempt">
         <input type="hidden" name="form-name" :value="`contact`" />
         <div class="columns is-multiline" style="display: none;">
+          <input type="text" name="bot-field" tabindex="-1" autocomplete="off" />
           <div class="column is-6 is-offset-3">
             <input class="form__input" type="text" id="firstName" name="First Name" :value="formData.firstName">
           </div>
@@ -68,7 +71,7 @@
             <input class="form__input"  type="text" id="lastName" name="Last Name" :value="formData.lastName">
           </div>
           <div class="column is-6 is-offset-3">
-            <input class="form__input"  type="email" id="email" name="Email"   :value="formData.email">
+            <input class="form__input"  type="text" id="email" name="Email"   :value="formData.email">
           </div>
           <div class="column is-6 is-offset-3">
             <input class="form__input"  type="phone" id="phone" name="Phone"   :value="formData.phone">
@@ -85,7 +88,7 @@
 
             <button class="button m-t-10 is-fullwidth" :disabled="isFormInvalid">
                 <span class="text">
-                  Kontaktiraj
+                  Pošalji poruku
                 </span>
               <span class="dot"></span>
               <span class="icon-wrapper">
@@ -105,9 +108,25 @@
 <script lang="ts">
 import Vue from 'vue';
 import {Component} from 'vue-property-decorator';
+import { createContactSubmissionAttemptTracker } from '@/services/googleAds';
 
 @Component
 class ContactForm extends Vue {
+  trackedSubmitEvents = new WeakSet();
+
+  trackSubmissionAttempt(event = new Event('submit')) {
+    try {
+      const form = event.currentTarget;
+      if (!(form instanceof HTMLFormElement)) return;
+      if (this.trackedSubmitEvents.has(event) || this.isFormInvalid || !form.checkValidity()) return;
+      this.trackedSubmitEvents.add(event);
+      // This records a validated attempt, not confirmation that Netlify received it.
+      createContactSubmissionAttemptTracker()();
+    } catch (_) {
+      // Tracking must never interfere with native form submission.
+    }
+  }
+
   formData = {
     firstName: '',
     lastName: '',

@@ -16,7 +16,7 @@
           </div>
           <div class="column is-2">
             <button class="button" @click="contact">
-              Kontaktiraj
+              Pošaljite upit
             </button>
           </div>
         </div>
@@ -44,7 +44,7 @@
           </router-link>
         </div>
         <button class="button is-yellow" @click="contact">
-          Kontaktiraj
+          Pošaljite upit
         </button>
     </div>
 
@@ -97,7 +97,7 @@ class Navigation extends Vue {
         link: '/oMeni'
       },
       {
-        name: 'O Gestalt terapiji',
+        name: 'O gestalt psihoterapiji',
         link: '/oGestaltTerapiji'
       },
       {
@@ -105,7 +105,7 @@ class Navigation extends Vue {
         link: '/usluge'
       },
       {
-        name: 'Suradnja',
+        name: 'Profesionalno iskustvo i suradnja',
         link: '/suradnja'
       },
       {

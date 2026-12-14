@@ -4,26 +4,22 @@
       Usluge i cjenik
     </h1>
 
-    <div class="columns is-multiline is-justify-content-center p-t-20 p-b-20" style="gap: 30px;">
-      <div v-for="s in services" :key="`service-${s.name}`" class="service">
-          <div class="title">
-            <h2 v-html="s.name"/>
-          </div>
-          <p v-text="s.price" class="price"></p>
+    <div class="columns is-multiline is-justify-content-center p-t-20 p-b-20 service-list">
+      <div v-for="s in services" :key="s.name" class="service">
+        <div class="title"><h2>{{ s.name }}</h2></div>
+        <div class="description">
+          <p v-for="paragraph in s.description" :key="paragraph">{{ paragraph }}</p>
+        </div>
+        <div class="service__details">
           <div class="separator"></div>
-          <p v-text="s.duration" class="duration"></p>
+          <p class="duration">{{ s.duration }}</p>
+          <p class="price">{{ s.price }}</p>
+        </div>
       </div>
     </div>
-    <p>
-      Savjetovanje je moguće dogovoriti u živo ili u online okruženju putem Google Meeta ili Zooma.
-    </p>
-    <p>
-      Radno vrijeme prema dogovoru.
-    </p>
-
-<!--    <p class="p-t-10 info">-->
-<!--      Obveznik nije u sustavu PDV-a, PDV nije obračunat temeljem čl. 90 st.1 i st.2 Zakona o PDV-u (Narodne novine br. 73/13)-->
-<!--    </p>-->
+    <h2 class="meeting-title">Način održavanja susreta</h2>
+    <p>Susrete je moguće dogovoriti uživo ili online, putem platformi Google Meet, Zoom i WhatsApp videopoziva.</p>
+    <p>Radno vrijeme prema dogovoru.</p>
   </div>
 </template>
 
@@ -35,30 +31,33 @@ import { Component } from 'vue-property-decorator';
 class Services extends Vue {
   get services() {
     return [
-      // {
-      //   name: '<span class="is-block-desktop">Individualno savjetovanje</span> <span class="is-block-desktop"> za mlade punoljetne osobe,</span> studente i nezaposlene',
-      //   price: '30€',
-      //   duration: '60 minuta',
-      // },
-      // {
-      //   name: '<span class="is-block-desktop">Individualno savjetovanje</span> za mlade do 18 godina',
-      //   price: '27€',
-      //   duration: '60 minuta',
-      // },
-      // {
-      //   name: '<span class="is-block-desktop">Individualno savjetovanje</span> za zaposlene',
-      //   price: '40€',
-      //   duration: '60 minuta',
-      // },
       {
-        name: '<span class="is-block-desktop">Individualno savjetovanje</span> za punoljetne osobe',
-        price: '50€',
+        name: 'Individualna psihoterapija',
+        description: [
+          'Individualna psihoterapija namijenjena je odraslim osobama koje se suočavaju s emocionalnim poteškoćama, anksioznošću, stresom, izazovima u međuljudskim odnosima ili različitim životnim promjenama.',
+          'Psihoterapijski rad može pomoći u prepoznavanju i razumijevanju vlastitih osjećaja, potreba i obrazaca ponašanja te razvijanju novih načina suočavanja sa životnim izazovima.',
+        ],
         duration: '60 minuta',
+        price: '50 €',
       },
       {
-        name: '<span class="is-block-desktop">Partnersko savjetovanje</span>',
-        price: '70€',
+        name: 'Partnerska psihoterapija',
+        description: [
+          'Partnerska psihoterapija namijenjena je parovima koji se suočavaju s teškoćama u komunikaciji, ponavljajućim sukobima, osjećajem udaljenosti ili drugim izazovima u partnerskom odnosu.',
+          'U radu s parovima, uz gestalt pristup, primjenjujem i elemente Imago terapije partnerskih odnosa, s naglaskom na međusobno razumijevanje, prepoznavanje potreba obaju partnera i razvijanje kvalitetnije komunikacije.',
+        ],
         duration: '90 minuta',
+        price: '70 €',
+      },
+      {
+        name: 'Savjetovanje za mlade',
+        description: [
+          'Savjetovanje za mlade namijenjeno je adolescentima i mladima kojima je potrebna pedagoška i razvojna podrška u suočavanju s izazovima odrastanja, obrazovanja i svakodnevnog života.',
+          'Savjetovanje može obuhvaćati teme poput školskih i studijskih poteškoća, motivacije za učenje, organizacije vremena, odnosa s vršnjacima, komunikacije, donošenja odluka i osobnog razvoja.',
+          'Rad je usmjeren na prepoznavanje vlastitih sposobnosti, razvijanje samopouzdanja i vještina potrebnih za uspješnije suočavanje sa svakodnevnim izazovima.',
+        ],
+        duration: '60 minuta',
+        price: '50 €',
       },
     ];
   }
@@ -80,12 +79,26 @@ export default Services;
     text-align: center;
   }
 
+  .service-list {
+    gap: 30px;
+    align-items: stretch;
+  }
+
+  .meeting-title {
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+
   .service {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 260px;
+    max-width: 440px;
     background: #F8F5F1;
     padding: 20px;
 
     @media screen and (max-width: 768px) {
-      margin-bottom: 20px;
+      margin: 0 auto 20px;
     }
 
     > * {
@@ -116,6 +129,15 @@ export default Services;
       }
     }
 
+    .description p + p {
+      margin-top: 1em;
+    }
+
+    .service__details {
+      margin-top: auto;
+      padding-top: 20px;
+    }
+
     .price {
       font-size: 34px;
     }
@@ -128,7 +150,7 @@ export default Services;
       height: 2px;
       width: 50%;
       background: #DED0BF;
-      margin: 10px auto;
+      margin: 0 auto 10px;
     }
   }
 
