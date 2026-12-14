@@ -17,6 +17,7 @@
           info@drugipogled.hr
         </a>
       </div>
+      <button class="cookie-settings" type="button" @click="openCookieSettings">Postavke kolačića</button>
       <div class="social-media">
         <a href="https://www.facebook.com/drugi.pogled.savjetovanje" target="_blank">
           <svg-icons icon="facebook" stroke="transparent" fill="#03AFAE" :width="24" :height="24"/>
@@ -29,7 +30,7 @@
     <div class="footer__bottom">
       <div class="obrt">
           <span class="has-text-weight-semibold is-block">
-            Drugi pogled, obrt za savjetovanje i poduku, vl. Danijela Tadić
+            Drugi pogled, obrt za psihoterapiju i savjetovanje, vl. Danijela Tadić, Zagreb, Hercegovačka ulica 59
           </span>
         <span class="is-block">
             IBAN: HR1624020061140467055
@@ -53,9 +54,14 @@
 <script lang="ts">
 import Vue from 'vue';
 import { Component } from 'vue-property-decorator';
+import { cookieConsent } from '@/services/cookieConsent';
 
 @Component
 class Footer extends Vue {
+  openCookieSettings() {
+    cookieConsent.open();
+  }
+
   get navigationItems() {
     return [
       {
@@ -67,7 +73,7 @@ class Footer extends Vue {
         link: '/oMeni'
       },
       {
-        name: 'O Gestalt terapiji',
+        name: 'O gestalt psihoterapiji',
         link: '/oGestaltTerapiji'
       },
       {
@@ -75,7 +81,7 @@ class Footer extends Vue {
         link: '/usluge'
       },
       {
-        name: 'Suradnja',
+        name: 'Profesionalno iskustvo i suradnja',
         link: '/suradnja'
       },
       {
@@ -132,6 +138,19 @@ export default Footer;
       a:not(:hover) {
         color: #ffffff;
       }
+    }
+
+    .cookie-settings {
+      color: #fff;
+      background: transparent;
+      border: 0;
+      padding: 4px;
+      margin-bottom: 20px;
+      font: inherit;
+      text-decoration: underline;
+      cursor: pointer;
+
+      &:focus-visible { outline: 3px solid #03afae; outline-offset: 3px; }
     }
 
     .social-media {

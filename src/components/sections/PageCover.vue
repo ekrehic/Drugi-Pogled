@@ -1,27 +1,12 @@
 <template>
     <div class="cover">
       <div class="cover__content section">
-        <img class="logo" src="@/assets/images/drugi-pogled-logo.png" alt="DRUGI POGLED"/>
-        <h3 >
-          Drugi pogled nudi usluge
-          <span class="has-text-weight-semibold">
-            individualnog i partnerskog savjetovanja
-          </span>
-           koristeći metode i tehnike
-          <span class="has-text-weight-semibold">
-            Gestalt terapije.
-          </span>
-          <span class="is-block"></span>
-          Savjetovanje je namijenjeno
-          <span class="has-text-weight-semibold">
-            mladima i odraslima,
-          </span>
-          a s ciljem unapređenja mentalnog zdravlja te
-          <span class="has-text-weight-semibold">
-            poboljšanja kvalitete života
-          </span>
-          naših klijenata.
-        </h3>
+        <img class="logo" src="@/../public/drugi-pogled-logo.png" alt="DRUGI POGLED"/>
+        <p class="logo__subtitle">Psihoterapija i savjetovanje</p>
+        <div class="cover__intro">
+          <p>Drugi pogled pruža usluge <span class="has-text-weight-semibold">individualne i partnerske psihoterapije</span>, temeljene na načelima <span class="has-text-weight-semibold">gestalt psihoterapije</span>, uz primjenu elemenata <span class="has-text-weight-semibold">Imago terapije</span> u radu s parovima.</p>
+          <p>Psihoterapija je prostor u kojem, kroz odnos povjerenja i razumijevanja, možemo istraživati vlastita iskustva, emocije i obrasce odnosa te otvarati mogućnosti za <span class="has-text-weight-semibold">osobni rast, promjenu i kvalitetnije odnose.</span></p>
+        </div>
         <button class="button is-large" @click="modals.contact = true">
           Zatražite termin
         </button>
@@ -55,7 +40,7 @@ export default PageCover;
 <style lang="scss">
 .cover {
   position: relative;
-  height: calc(100vh - 72px);
+  min-height: calc(100vh - 72px);
   background-image: url("images/DrugiPogled-cover.png");
   background-position: bottom;
 
@@ -65,7 +50,7 @@ export default PageCover;
 
   .cover__content {
     display: flex;
-    height: 100%;
+    min-height: calc(100vh - 72px);
     flex-direction: column;
     align-items: center;
     justify-content: center;
@@ -75,7 +60,7 @@ export default PageCover;
 
     .logo {
       max-width: 380px;
-      margin-bottom: 20px;
+      margin-bottom: 0;
 
       @media (min-resolution: 240dpi) {
         max-width: 300px;
@@ -94,6 +79,16 @@ export default PageCover;
       }
     }
 
+    .logo__subtitle {
+      color: #00aaa9;
+      font-family: 'Advent Pro', sans-serif;
+      font-size: 20px;
+      letter-spacing: 3px;
+      text-transform: lowercase;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
     .wave {
       max-width: 100px;
       margin-bottom: 40px;
@@ -104,29 +99,20 @@ export default PageCover;
 
     }
 
-    h3 {
-      //color: #ffffff;
+    .cover__intro {
       margin-bottom: 30px;
-      //max-width: 1000px;
       text-align: center;
-      //font-size: 20px;
-     // text-shadow: 1px 1px 1px rgba(34, 47, 79, 0.2);
+      max-width: 1200px;
 
-      //@media (min-resolution: 108dpi) {
-      //  font-size: 30px;
-      //}
+      p {
+        font-size: 20px;
+        text-align: center;
 
-      //@media screen and (max-width: 1024px) {
-      //  font-size: 30px;
-      //}
-      //
-      //@media screen and (max-width: 768px) {
-      //  font-size: 26px;
-      //}
-      //
-      //@media screen and (max-width: 420px) {
-      //  font-size: 24px;
-      //}
+        & + p { margin-top: 1em; }
+
+        @media (min-resolution: 208dpi) { font-size: 18px; }
+        @media screen and (max-width: 768px) { font-size: 18px; }
+      }
     }
 
     .button {
