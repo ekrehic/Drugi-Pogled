@@ -7,14 +7,14 @@
 
       <div class="navigation__menu is-hidden-touch">
         <div class="columns is-vcentered">
-          <div v-for="item in navigationItems" :key="`nav-${item.name}`" class="column is-2">
+          <div v-for="item in navigationItems" :key="`nav-${item.name}`" class="column">
             <div class="navigation__item">
               <router-link :to="item.link">
                 {{ item.name }}
               </router-link>
             </div>
           </div>
-          <div class="column is-2">
+          <div class="column">
             <button class="button" @click="contact">
               Pošaljite upit
             </button>
@@ -105,7 +105,7 @@ class Navigation extends Vue {
         link: '/usluge'
       },
       {
-        name: 'Profesionalno iskustvo i suradnja',
+        name: 'Iskustvo i suradnja',
         link: '/suradnja'
       },
       {
@@ -161,18 +161,13 @@ export default Navigation;
     }
 
     .navigation__menu {
-      width: 70%;
-
-      @media (min-resolution: 280dpi) {
-        width: 80%;
-      }
-
       .columns {
-        text-align: right;
-        justify-content: space-between;
+        display: flex;
+        align-items: center;
+        margin: 0;
 
         .column {
-          width: unset;
+          flex: none;
         }
       }
 
@@ -191,6 +186,13 @@ export default Navigation;
           &:hover {
             color: #03AFAE;
           }
+        }
+      }
+
+      @media screen and (max-width: 1399px) {
+        .navigation__item,
+        .button {
+          font-size: 14px;
         }
       }
 
